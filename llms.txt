@@ -1,0 +1,83 @@
+# netcn 素材库 / netcn Resources
+
+> 免费、免登录、可直接下载的原创素材库；内容含模板（中英双语，PDF + HTML）、开源图标库与字体导航。
+
+## 模板
+- 简约简历 / Simple Resume: https://res.netcn.org/t/simple-resume/
+- 英文简历 / English Resume: https://res.netcn.org/t/english-resume/
+- 会议纪要 / Meeting Notes: https://res.netcn.org/t/meeting-notes/
+- 周报 / Weekly Report: https://res.netcn.org/t/weekly-report/
+- 月度预算 / Monthly Budget: https://res.netcn.org/t/monthly-budget/
+- 课程表 / Class Timetable: https://res.netcn.org/t/timetable/
+- 搬家清单 / Moving Checklist: https://res.netcn.org/t/moving-checklist/
+- 旅行打包清单 / Packing List: https://res.netcn.org/t/packing-list/
+- 双栏简历 / Two-column Resume: https://res.netcn.org/t/two-column-resume/
+- 项目简报 / Project Brief: https://res.netcn.org/t/project-brief/
+- 发票 / 收据 / Invoice / Receipt: https://res.netcn.org/t/invoice-template/
+- 学习计划表 / Study Plan: https://res.netcn.org/t/study-plan/
+- 购物清单 / Grocery List: https://res.netcn.org/t/grocery-list/
+- 创意简历 / Creative Resume: https://res.netcn.org/t/creative-resume/
+- 项目计划 / Project Plan: https://res.netcn.org/t/project-plan/
+- 复盘模板 / Retrospective: https://res.netcn.org/t/retro/
+- 一页纸报告 / One-page Report: https://res.netcn.org/t/one-pager/
+- 储蓄计划 / Savings Plan: https://res.netcn.org/t/savings-plan/
+- 支出记录 / Expense Tracker: https://res.netcn.org/t/expense-tracker/
+- 阅读记录 / Reading Log: https://res.netcn.org/t/reading-log/
+- 备考倒计时 / Exam Countdown: https://res.netcn.org/t/exam-countdown/
+- 家庭维护清单 / Home Maintenance: https://res.netcn.org/t/home-maintenance/
+- 宠物照护表 / Pet Care Sheet: https://res.netcn.org/t/pet-care/
+- 旅行计划 / Travel Planner: https://res.netcn.org/t/travel-planner/
+- 每日记录 / Daily Log: https://res.netcn.org/t/daily-log/
+- 留学申请简历 / Grad School Resume: https://res.netcn.org/t/grad-school-resume/
+- 决策记录 / Decision Log: https://res.netcn.org/t/decision-log/
+- 订阅管理 / Subscription Tracker: https://res.netcn.org/t/subscription-tracker/
+- 词汇本 / Vocabulary Notebook: https://res.netcn.org/t/vocabulary-notebook/
+- 礼物清单 / Gift List: https://res.netcn.org/t/gift-list/
+- 自由职业发票 / Freelance Invoice: https://res.netcn.org/t/freelance-invoice/
+- 每周菜单 / Weekly Meal Plan: https://res.netcn.org/t/weekly-meal-plan/
+- 习惯打卡 / Habit Tracker: https://res.netcn.org/t/habit-tracker/
+- 车辆保养 / Car Maintenance: https://res.netcn.org/t/car-maintenance/
+- 会议议程 / Meeting Agenda: https://res.netcn.org/t/meeting-agenda/
+- 求职信 / Cover Letter: https://res.netcn.org/t/cover-letter/
+- 推荐信 / Reference Letter: https://res.netcn.org/t/reference-letter/
+- 实习简历 / Intern Resume: https://res.netcn.org/t/intern-resume/
+- 任务追踪表 / Task Tracker: https://res.netcn.org/t/task-tracker/
+- 联系人清单 / Contact List: https://res.netcn.org/t/contact-list/
+- 销售周报 / Sales Weekly Report: https://res.netcn.org/t/sales-report/
+- 家庭预算表 / Household Budget: https://res.netcn.org/t/household-budget/
+- 贷款还款表 / Loan Repayment Schedule: https://res.netcn.org/t/loan-repayment/
+- 礼金预算表 / Gift Budget: https://res.netcn.org/t/gift-budget/
+- 论文提纲 / Thesis Outline: https://res.netcn.org/t/thesis-outline/
+- 语言笔记本 / Language Notebook: https://res.netcn.org/t/language-notebook/
+- 学期课程表 / Semester Course Schedule: https://res.netcn.org/t/course-schedule/
+- 婚礼筹备清单 / Wedding Checklist: https://res.netcn.org/t/wedding-checklist/
+- 待产包清单 / Hospital Bag Checklist: https://res.netcn.org/t/baby-gear-list/
+- 家庭物品清单 / Home Inventory: https://res.netcn.org/t/home-inventory/
+- 家庭每周菜单 / Weekly Family Menu: https://res.netcn.org/t/kitchen-weekly-menu/
+- 每周采购清单 / Weekly Grocery List: https://res.netcn.org/t/kitchen-shopping-list/
+- 周末备餐计划 / Weekend Meal Prep Plan: https://res.netcn.org/t/kitchen-meal-prep/
+- 厨房库存与保质期登记表 / Pantry Inventory & Expiry Log: https://res.netcn.org/t/kitchen-pantry-log/
+- 厨房清洁打卡表 / Kitchen Cleaning Checklist: https://res.netcn.org/t/kitchen-cleaning-log/
+- 长辈日常照护日程表 / Elder Daily Care Schedule: https://res.netcn.org/t/care-elder-daily/
+- 家庭用药记录表 / Home Medication Log: https://res.netcn.org/t/care-medication-log/
+- 复诊准备清单 / Clinic Visit Preparation Sheet: https://res.netcn.org/t/care-visit-prep/
+- 家庭紧急联络卡 / Family Emergency Contact Card: https://res.netcn.org/t/care-emergency-card/
+- 照护交接班记录表 / Caregiver Handover Sheet: https://res.netcn.org/t/care-handover/
+- 活动流程执行表 / Event Run Sheet: https://res.netcn.org/t/event-run-sheet/
+- 活动预算与结算表 / Event Budget & Settlement Sheet: https://res.netcn.org/t/event-budget/
+- 活动供应商联络表 / Event Vendor Contacts: https://res.netcn.org/t/event-vendors/
+- 活动嘉宾签到与回执表 / Event Guest List & RSVP: https://res.netcn.org/t/event-guest-list/
+- 活动物料与设备清点表 / Event Supplies & Equipment Checklist: https://res.netcn.org/t/event-supplies/
+- 客户项目提案简报 / Client Project Proposal Brief: https://res.netcn.org/t/biz-proposal/
+- 应收账款与开票登记表 / Invoice & Receivables Tracker: https://res.netcn.org/t/biz-invoice-tracker/
+- 服务报价单 / Service Quote: https://res.netcn.org/t/biz-quote/
+- 内容发布日历 / Content Publishing Calendar: https://res.netcn.org/t/biz-content-calendar/
+- 客户跟进记录表 / Client Follow-up Tracker: https://res.netcn.org/t/biz-client-followup/
+
+## 许可
+原创模板、数据、预览图与页面文字采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。原创源代码采用 MIT License；第三方图标、字体与库适用各自原许可，不纳入本站 CC BY 4.0 或 MIT 范围。
+
+## 法律
+使用条款: https://res.netcn.org/terms/
+隐私政策: https://res.netcn.org/privacy/
+许可: https://res.netcn.org/license/

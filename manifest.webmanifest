@@ -1,0 +1,22 @@
+{
+  "name": "netcn 素材库 · 免费素材下载",
+  "short_name": "netcn 素材",
+  "description": "免费、免登录的简历、办公、学习模板，中英双语。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#05080d",
+  "theme_color": "#b45309",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
